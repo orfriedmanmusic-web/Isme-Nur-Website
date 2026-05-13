@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessibility Statement — ISME NUR</title>
+    <meta name="description" content="Accessibility statement for the ISME NUR website.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --black: #050505;
+            --white: #f0f0f0;
+            --gold:  #c9a870;
+            --mid:   #909090;
+            --dim:   #787878;
+            --line:  rgba(255,255,255,.055);
+        }
+        html { scroll-behavior: smooth; }
+        body {
+            background: var(--black);
+            color: var(--white);
+            font-family: 'Inter', sans-serif;
+            font-weight: 300;
+            font-size: 16px;
+            line-height: 1.8;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* NAV */
+        nav {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 900;
+            height: 70px; display: flex; align-items: center;
+            justify-content: space-between; padding: 0 6%;
+            background: rgba(5,5,5,.92);
+            backdrop-filter: blur(24px);
+            border-bottom: 1px solid var(--line);
+        }
+        .n-logo {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1.55rem; letter-spacing: .42em;
+            color: var(--white); text-decoration: none;
+            text-transform: uppercase;
+        }
+        .n-back {
+            font-size: .65rem; font-weight: 400;
+            letter-spacing: .22em; text-transform: uppercase;
+            color: var(--mid); text-decoration: none;
+            transition: color .3s;
+        }
+        .n-back:hover { color: var(--white); }
+        .n-logo:focus-visible, .n-back:focus-visible {
+            outline: 1px solid rgba(201,168,112,.5); outline-offset: 5px;
+        }
+
+        /* CONTENT */
+        main {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 120px 6% 80px;
+        }
+        .eyebrow {
+            font-size: .62rem; font-weight: 400;
+            letter-spacing: .28em; text-transform: uppercase;
+            color: var(--gold); display: block; margin-bottom: 1.2rem;
+        }
+        h1 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: clamp(3rem, 8vw, 5rem);
+            font-weight: 400; letter-spacing: .08em;
+            line-height: .92; text-transform: uppercase;
+            color: var(--white); margin-bottom: 2.4rem;
+        }
+        .rule {
+            width: 48px; height: 1px;
+            background: linear-gradient(90deg, var(--gold), transparent);
+            margin-bottom: 2.8rem;
+        }
+        h2 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1.5rem; letter-spacing: .1em;
+            text-transform: uppercase; color: var(--white);
+            margin: 2.8rem 0 .8rem;
+        }
+        p {
+            color: rgba(240,240,240,.75);
+            margin-bottom: 1.2rem;
+            font-size: .95rem;
+        }
+        ul {
+            list-style: none;
+            margin-bottom: 1.4rem;
+        }
+        ul li {
+            color: rgba(240,240,240,.75);
+            font-size: .95rem;
+            padding: .3rem 0 .3rem 1.2rem;
+            position: relative;
+        }
+        ul li::before {
+            content: '—';
+            position: absolute; left: 0;
+            color: var(--gold); font-size: .8rem;
+        }
+        a {
+            color: var(--gold);
+            text-decoration: none;
+            border-bottom: 1px solid rgba(201,168,112,.3);
+            transition: border-color .3s;
+        }
+        a:hover { border-color: var(--gold); }
+        a:focus-visible {
+            outline: 1px solid rgba(201,168,112,.5);
+            outline-offset: 3px;
+        }
+        .contact-block {
+            margin-top: 2.8rem;
+            padding: 1.8rem 2rem;
+            border: 1px solid rgba(255,255,255,.055);
+            border-left: 2px solid rgba(201,168,112,.35);
+        }
+        .contact-block p { margin: 0; }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 2.4rem 6%;
+            border-top: 1px solid var(--line);
+            font-size: .6rem; letter-spacing: .18em;
+            text-transform: uppercase; color: var(--dim);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<nav role="navigation" aria-label="Site navigation">
+    <a href="index.html" class="n-logo" aria-label="ISME NUR — Back to home">ISME NUR</a>
+    <a href="index.html" class="n-back" aria-label="Back to main website">← Back to Site</a>
+</nav>
+
+<main id="main-content">
+    <span class="eyebrow">Legal</span>
+    <h1>Accessibility<br>Statement</h1>
+    <div class="rule" aria-hidden="true"></div>
+
+    <p>
+        ISME NUR is committed to making this website accessible to all users,
+        including people with disabilities. We are actively working to improve
+        the accessibility of our content in accordance with the
+        <strong>Web Content Accessibility Guidelines (WCAG) 2.0, Level AA</strong>
+        and the Israeli Equal Rights for Persons with Disabilities Regulations (Service Accessibility), 5768–2008.
+    </p>
+
+    <h2>Current Status</h2>
+    <p>
+        This website is partially compliant with WCAG 2.0 Level AA. We are continuously
+        working to identify and resolve accessibility barriers.
+    </p>
+    <p>Accessibility features currently implemented include:</p>
+    <ul>
+        <li>Keyboard navigation support for all interactive elements</li>
+        <li>Visible focus indicators for keyboard users</li>
+        <li>Descriptive alt text on all images</li>
+        <li>Semantic HTML structure with proper landmarks</li>
+        <li>Accessible form labels and error handling</li>
+        <li>Skip-to-main-content link</li>
+        <li>Sufficient color contrast ratios (WCAG AA)</li>
+        <li>Support for reduced motion preferences</li>
+        <li>Screen reader-friendly ARIA labels on all interactive elements</li>
+    </ul>
+
+    <h2>Known Limitations</h2>
+    <p>
+        We are aware of the following areas that are still being improved:
+    </p>
+    <ul>
+        <li>The custom audio player may have limited screen reader support on some browsers</li>
+        <li>Some animated elements may still be visible with reduced motion on older browsers</li>
+    </ul>
+
+    <h2>Feedback & Contact</h2>
+    <p>
+        If you experience any difficulty accessing content on this website, or if you have
+        suggestions for improving accessibility, please contact us. We aim to respond
+        to accessibility feedback within 5 business days.
+    </p>
+
+    <div class="contact-block" role="region" aria-label="Accessibility contact">
+        <p>
+            Email:&nbsp;
+            <a href="mailto:hello@ismenur.com" aria-label="Send accessibility feedback email">hello@ismenur.com</a>
+            &nbsp;· Subject: <em>Accessibility Feedback</em>
+        </p>
+    </div>
+
+    <h2>Date of Statement</h2>
+    <p>This statement was last updated: <time datetime="2025-05">May 2025</time>.</p>
+</main>
+
+<footer role="contentinfo">
+    <span>© 2024 ISME NUR · Or Friedman · All rights reserved</span>
+</footer>
+
+</body>
+</html>
